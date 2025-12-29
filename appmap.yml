@@ -1,0 +1,4 @@
+name: avtoelon_analytics
+packages:
+  - path: main
+  - path: app
